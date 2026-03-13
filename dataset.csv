@@ -1,0 +1,185 @@
+message,label
+"Congratulations! You won $1,000,000 in the lottery! Click here to claim your prize now!",scam
+"URGENT! Your bank account will be suspended. Verify your identity immediately at this link.",scam
+"Your package delivery failed. Update your address here to receive your parcel.",scam
+"You have been selected for a free iPhone 15 Pro! Claim now before it expires!",scam
+"ALERT: Suspicious activity detected on your PayPal account. Login to verify now.",scam
+"Your crypto wallet needs immediate verification. Click here or lose access forever.",scam
+"Congratulations! You are the winner of our $5000 cash giveaway! Claim your prize!",scam
+"Your Netflix subscription has expired. Update payment details to avoid suspension.",scam
+"URGENT: IRS tax refund of $2,847 is waiting. Click to claim within 24 hours.",scam
+"You have won a free vacation to Hawaii! Click here to book your trip now!",scam
+"Your Amazon account has been locked. Verify your identity immediately.",scam
+"Click this link to get 90% off on all products! Limited time offer!",scam
+"Your Microsoft account has been compromised. Reset password immediately.",scam
+"Earn $5000 per week working from home! No experience needed! Click here!",scam
+"Your credit card has been charged $999. If this wasn't you, click here immediately.",scam
+"FINAL NOTICE: Your account will be deleted in 24 hours. Verify now!",scam
+"You have been pre-approved for a $50,000 loan! Click to accept offer!",scam
+"Your Facebook account will be disabled. Verify your identity now.",scam
+"Claim your free gift card worth $500! Limited time offer! Click now!",scam
+"Your Google account has suspicious login. Verify your password immediately.",scam
+"Investment opportunity! Double your money in 30 days! Click here!",scam
+"Your phone bill is overdue. Pay now to avoid service disconnection.",scam
+"You have a package waiting. Pay $2.99 shipping fee to receive it.",scam
+"Your Apple ID has been locked. Verify your account to unlock.",scam
+"Win a brand new Tesla! Enter your details here to participate!",scam
+"Your email account will be closed. Click here to keep it active.",scam
+"Get rich quick! Invest in cryptocurrency and earn 500% returns!",scam
+"Your Instagram account has been reported. Verify to avoid deletion.",scam
+"Free money! Government stimulus check available. Claim yours now!",scam
+"Your computer has a virus! Download this software immediately!",scam
+"Hi mom, how are you doing today?",safe
+"Thanks for your help yesterday! I really appreciate it.",safe
+"Can we meet for coffee tomorrow at 3pm?",safe
+"I'll be home late tonight, don't wait up for me.",safe
+"Happy birthday! Hope you have a wonderful day!",safe
+"The meeting has been rescheduled to next Monday at 10am.",safe
+"I just finished reading that book you recommended. It was great!",safe
+"Don't forget to pick up milk on your way home.",safe
+"How was your day at work? Mine was pretty busy.",safe
+"I'm running a few minutes late, be there soon.",safe
+"Thanks for the birthday gift! I love it!",safe
+"Let's plan a family dinner this weekend.",safe
+"I saw your message, will call you back in 10 minutes.",safe
+"The weather is beautiful today, perfect for a walk.",safe
+"I'm thinking of ordering pizza for dinner. What do you think?",safe
+"Congratulations on your new job! You deserve it!",safe
+"I'll send you the photos from the trip tomorrow.",safe
+"Good morning! Hope you slept well.",safe
+"Can you help me with this project when you have time?",safe
+"I'm at the grocery store. Do you need anything?",safe
+"The kids are doing great in school this year.",safe
+"I booked the hotel for our vacation next month.",safe
+"Thanks for inviting me to the party! I had a great time.",safe
+"I'm feeling much better today, thanks for asking.",safe
+"Let me know when you're free to chat.",safe
+"I found a great recipe we should try this weekend.",safe
+"The car is ready for pickup at the mechanic.",safe
+"I'll drop off the documents at your office tomorrow.",safe
+"Have a safe flight! Text me when you land.",safe
+"I'm proud of you for finishing that course!",safe
+"Your order has been shipped and will arrive in 2-3 business days.",safe
+"Thank you for your purchase. Your receipt is attached.",safe
+"Your appointment is confirmed for Tuesday at 2pm.",safe
+"Your subscription will renew on the 15th of next month.",safe
+"Welcome to our service! Here's how to get started.",safe
+"Your password has been successfully changed.",safe
+"Your payment of $49.99 has been processed successfully.",safe
+"Thank you for contacting customer support. We're here to help.",safe
+"Your flight is on time. Gate B12, boarding at 3:30pm.",safe
+"Your reservation at Restaurant ABC is confirmed for 7pm tonight.",safe
+"Reminder: Your dentist appointment is tomorrow at 10am.",safe
+"Your package has been delivered to your front door.",safe
+"Your monthly statement is now available in your account.",safe
+"Thank you for your feedback! We appreciate your input.",safe
+"Your warranty registration has been completed successfully.",safe
+"Your refund of $29.99 has been processed and will appear in 3-5 days.",safe
+"Welcome back! We've missed you.",safe
+"Your account has been upgraded successfully.",safe
+"Thank you for being a valued customer for 5 years!",safe
+"Your request has been received and is being processed.",safe
+
+"Phone: +1234567890, Type: Unknown, Details: ",safe
+"Phone: +9876543210, Type: Unknown, Details: Friend calling",safe
+"Phone: +5551234567, Type: Unknown, Details: ",safe
+"Phone: +1112223333, Type: Unknown, Details: Family member",safe
+"Phone: +4445556666, Type: Unknown, Details: Work colleague",safe
+"Phone: +7778889999, Type: Unknown, Details: ",safe
+"Phone: +3334445555, Type: Unknown, Details: Doctor's office",safe
+"Phone: +6667778888, Type: Unknown, Details: ",safe
+"Phone: +2223334444, Type: Unknown, Details: School calling",safe
+"Phone: +8889990000, Type: Unknown, Details: ",safe
+"Phone: +1234567890, Type: Tech Support, Details: Caller from Microsoft said computer has virus, asked for remote access",scam
+"Phone: +9876543210, Type: Bank, Details: Claimed to be from bank, asked for card number and PIN",scam
+"Phone: +5551234567, Type: IRS/Tax, Details: Said I owe taxes, threatened arrest, demanded immediate payment",scam
+"Phone: +1112223333, Type: Lottery, Details: Won lottery I never entered, asked for bank details to claim prize",scam
+"Phone: +4445556666, Type: Tech Support, Details: Computer warranty expired, need to renew immediately with payment",scam
+"Phone: +7778889999, Type: Bank, Details: Account compromised, verify identity by providing SSN",scam
+"Phone: +3334445555, Type: Other, Details: Grandchild in trouble, need money wired urgently",scam
+"Phone: +6667778888, Type: Tech Support, Details: Apple support, iCloud hacked, need password to fix",scam
+"Phone: +2223334444, Type: IRS/Tax, Details: Final notice before legal action, pay now to avoid arrest",scam
+"Phone: +8889990000, Type: Lottery, Details: Government grant available, just pay processing fee",scam
+"Phone: 075571 74946, Type: Unknown, Details: ",safe
+"Phone: 075571, Type: Unknown, Details: ",safe
+"Phone: 07557174946, Type: Unknown, Details: ",safe
+"Phone: +44 7557 174946, Type: Unknown, Details: ",safe
+"Phone: 075571 74946, Type: Bank, Details: Urgent security alert, verify account now",scam
+"Phone: 075571 74946, Type: Tech Support, Details: Your computer is infected, call back immediately",scam
+"Phone: Unknown number, Type: Bank, Details: Suspicious activity on your account, click link to verify",scam
+"Phone: Unknown number, Type: Unknown, Details: You have won a prize, claim now",scam
+"Phone: Private number, Type: IRS/Tax, Details: Final warning, pay taxes or face arrest",scam
+
+"Brand: Nike, Product: Air Jordan 1, Price: $180, Seller: nike.com, Details: Official Nike store",safe
+"Brand: Apple, Product: iPhone 15 Pro, Price: $999, Seller: apple.com, Details: Authorized Apple retailer",safe
+"Brand: Samsung, Product: Galaxy S24, Price: $899, Seller: samsung.com, Details: Official Samsung store",safe
+"Brand: Adidas, Product: Ultraboost, Price: $160, Seller: adidas.com, Details: Adidas official website",safe
+"Brand: Sony, Product: PlayStation 5, Price: $499, Seller: bestbuy.com, Details: Authorized retailer",safe
+"Brand: Nike, Product: Air Max, Price: $140, Seller: footlocker.com, Details: Authorized Nike dealer",safe
+"Brand: Apple, Product: MacBook Pro, Price: $1999, Seller: apple.com, Details: Apple Store purchase",safe
+"Brand: Rolex, Product: Submariner, Price: $9000, Seller: Official Rolex dealer, Details: Comes with certificate",safe
+"Brand: Louis Vuitton, Product: Handbag, Price: $2500, Seller: louisvuitton.com, Details: Official LV store",safe
+"Brand: Canon, Product: EOS R5, Price: $3899, Seller: bhphotovideo.com, Details: Authorized Canon dealer",safe
+"Brand: Nike, Product: Air Jordan 1, Price: $50, Seller: sneaker-deals-china, Details: Ships from overseas, too cheap",scam
+"Brand: Apple, Product: iPhone 15 Pro Max 1TB, Price: $299, Seller: tech-wholesale-2024, Details: Brand new sealed, suspiciously cheap",scam
+"Brand: Rolex, Product: Submariner, Price: $500, Seller: luxury-watches-outlet, Details: No certificate, price too good to be true",scam
+"Brand: Nike, Product: Air Jordan, Price: $40, Seller: Unknown seller, Details: Replica, fake logo",scam
+"Brand: Apple, Product: AirPods Pro, Price: $29, Seller: aliexpress-seller, Details: Clone, not genuine Apple",scam
+"Brand: Gucci, Product: Belt, Price: $80, Seller: fashion-deals-2024, Details: Counterfeit, no authenticity card",scam
+"Brand: Ray-Ban, Product: Sunglasses, Price: $20, Seller: sunglasses-outlet, Details: Fake Ray-Ban, poor quality",scam
+"Brand: Samsung, Product: Galaxy S24 Ultra, Price: $199, Seller: phone-deals-china, Details: Clone phone, not original",scam
+"Brand: Adidas, Product: Yeezy, Price: $60, Seller: sneaker-replica, Details: Fake Adidas, wrong materials",scam
+"Brand: Louis Vuitton, Product: Wallet, Price: $100, Seller: lv-outlet-store, Details: Counterfeit LV, fake leather",scam
+
+"Call from unknown number asking for my credit card to verify identity",scam
+"Received call saying I won a cruise, just need to pay taxes first",scam
+"Caller ID showed my bank, but asked for my PIN over phone",scam
+"Got call from IRS threatening arrest if I don't pay immediately",scam
+"Someone called saying my social security number is suspended",scam
+"Received call offering to lower my credit card interest rate",scam
+"Caller said my computer warranty expired, need to renew now",scam
+"Got call from Amazon saying my account is locked, verify now",scam
+"Someone called offering free solar panels, just need bank info",scam
+"Received call saying I owe back taxes, pay now or go to jail",scam
+"My friend called to catch up and chat about weekend plans",safe
+"Doctor's office called to confirm my appointment tomorrow",safe
+"School called about my child's parent-teacher conference",safe
+"Received call from my bank's official number about my application",safe
+"My mom called to ask if I'm coming for dinner",safe
+"Got call from delivery service about package arrival time",safe
+"Pharmacy called to say my prescription is ready for pickup",safe
+"Received call from my insurance company about policy renewal",safe
+"My colleague called to discuss the project deadline",safe
+"Got call from dentist office to schedule cleaning appointment",safe
+"Brand new iPhone 15 Pro for $200, limited stock, order now!",scam
+"Authentic Rolex watch only $300, ships from China, no returns",scam
+"Designer handbag 90% off, pay now before sale ends!",scam
+"Nike shoes $30, original packaging, too good to miss!",scam
+"MacBook Pro $500, sealed box, contact seller immediately!",scam
+"Bought iPhone 15 Pro from Apple Store for $999, works perfectly",safe
+"Purchased Nike shoes from official Nike website for $150",safe
+"Got Samsung TV from Best Buy during sale for $800",safe
+"Ordered laptop from Amazon, arrived as described, genuine product",safe
+"Bought watch from authorized dealer with warranty certificate",safe
+
+"QR code contains: https://google.com",safe
+"QR code contains: https://amazon.com/products",safe
+"QR code contains: https://apple.com/iphone",safe
+"QR code scanned: Restaurant menu link",safe
+"QR code contains: Event registration form",safe
+"QR code contains: http://phishing-site.xyz",scam
+"QR code contains: http://fake-bank.tk/login",scam
+"QR code scanned: http://malware-download.ml",scam
+"QR code contains: http://192.168.1.1/admin",scam
+"QR code contains: Suspicious shortened URL bit.ly/xxxxx",scam
+
+"Thanks!",safe
+"Thank you!",safe
+"Great!",safe
+"Awesome!",safe
+"Perfect!",safe
+"You won $1M!",scam
+"You won $1,000,000!",scam
+"Claim your prize!",scam
+"Free money!",scam
+"Win big!",scam

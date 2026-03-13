@@ -1,0 +1,72 @@
+# Node modules
+/node_modules
+
+# Compilation output
+/dist
+
+# pnpm deploy output
+/bundle
+
+# Hardhat Build Artifacts
+/artifacts
+
+# Hardhat compilation (v2) support directory
+/cache
+
+# Typechain output
+/types
+
+# Hardhat coverage reports
+/coverage
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files - DO NOT PUSH
+test_*.py
+*_test.py
+COMPREHENSIVE_TEST.py
+DEPLOYMENT_VERIFICATION.py
+ULTIMATE_FEATURE_TEST.py
+FINAL_VERIFICATION.py
+verify_*.py
+demo.py
+
+# Documentation files - DO NOT PUSH
+*.md
+!README.md
+*.txt
+!requirements.txt
+
+# Old/backup files - DO NOT PUSH
+ollama_ai.py
+blockchain_client.py
+app_simple.py
+*.bak
+*.old
+
+# Scripts - DO NOT PUSH
+start.sh
+start.bat

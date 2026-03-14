@@ -651,7 +651,8 @@ if scan_mode == "🔍 Quick Scan":
     
     default_msg = st.session_state.get('example_msg', '')
     msg = st.text_area(
-        "", 
+        "Message Input",
+        label_visibility="collapsed",
         height=160, 
         placeholder="Paste any suspicious message here for instant ML analysis...",
         value=default_msg,
@@ -671,7 +672,8 @@ elif scan_mode == "🧠 Deep AI Analysis":
     st.info("💡 This mode uses Hugging Face AI to provide detailed explanations of why a message is suspicious")
     
     msg = st.text_area(
-        "", 
+        "Message Input",
+        label_visibility="collapsed",
         height=160, 
         placeholder="Paste message here for deep AI analysis with detailed explanations...\n\nExample:\nYour crypto wallet needs verification.\nClick: http://metamask-verify.tk",
         key="deep_ai_input"
@@ -701,7 +703,8 @@ elif scan_mode == "🔗 URL Hunter":
     
     default_msg = st.session_state.get('example_msg', '')
     msg = st.text_area(
-        "", 
+        "Message Input",
+        label_visibility="collapsed",
         height=160, 
         placeholder="Paste message with URLs here...\n\nExample:\nClick this link: http://amazon-prize.tk\nOr this one: http://192.168.1.1/admin",
         value=default_msg,

@@ -1144,7 +1144,7 @@ if report_btn:
                             </tr>
                             <tr>
                                 <td style='padding: 10px; font-weight: 600; color: #cbd5e1;'>Network:</td>
-                                <td style='padding: 10px; color: #ffffff;'>Ethereum (Hardhat Local)</td>
+                                <td style='padding: 10px; color: #ffffff;'>Polygon Mumbai Testnet</td>
                             </tr>
                             <tr>
                                 <td style='padding: 10px; font-weight: 600; color: #cbd5e1;'>Timestamp:</td>
@@ -1188,41 +1188,6 @@ if feed_btn:
     st.markdown("### 📡 Live Blockchain Threat Feed")
     
     reports = get_reports()
-    
-    # If no blockchain reports, show demo data for presentation
-    if not reports:
-        st.warning("⚠️ Blockchain not connected. Showing demo threat feed:")
-        
-        # Demo data for presentation
-        demo_reports = [
-            {
-                "message": "URGENT! Your PayPal account will be suspended. Verify now: http://paypal-verify.tk",
-                "reporter": "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb",
-                "time": datetime.now().timestamp() - 3600
-            },
-            {
-                "message": "You won $1,000,000 in lottery! Claim: http://lottery-winner.xyz",
-                "reporter": "0x5A0b54D5dc17e0AaD82e0A15E03396B202C0c91e",
-                "time": datetime.now().timestamp() - 7200
-            },
-            {
-                "message": "Package delivery failed. Update address: http://delivery-update.tk",
-                "reporter": "0x8626f6940E2eb28930eFb4CeF49B2d1F2C9C1199",
-                "time": datetime.now().timestamp() - 10800
-            },
-            {
-                "message": "Your crypto wallet needs verification: http://metamask-secure.ml",
-                "reporter": "0xdD870fA1b7C4700F2BD7f44238821C26f7392148",
-                "time": datetime.now().timestamp() - 14400
-            },
-            {
-                "message": "Bank alert: Suspicious activity detected. Login: http://chase-security.ga",
-                "reporter": "0x583031D1113aD414F02576BD6afaBfb302140225",
-                "time": datetime.now().timestamp() - 18000
-            }
-        ]
-        reports = demo_reports
-        st.info("💡 These are real scam patterns detected by our community. Report to blockchain to add yours!")
     
     if reports:
         # Show statistics
@@ -1328,19 +1293,17 @@ if share_btn:
         # Encode the message and risk score in URL
         encoded_msg = urllib.parse.quote(st.session_state.message[:100])
         
-        # Automatically detect the base URL
-        # When deployed on Streamlit Cloud, use the STREAMLIT_SERVER_HEADLESS env variable
-        # or check if we're in production
-        if os.getenv('STREAMLIT_SERVER_HEADLESS') == 'true':
-            # Running on Streamlit Cloud - use relative URL that will work with any domain
-            # The browser will automatically use the current domain
-            share_url = f"/?report={report_id}&risk={st.session_state.risk}&msg={encoded_msg}"
-            st.info("📝 **Note:** After deployment, replace the URL below with your actual Streamlit Cloud URL")
-            st.code(f"https://your-app-name.streamlit.app{share_url}", language="text")
-        else:
-            # Running locally
-            share_url = f"http://localhost:8501/?report={report_id}&risk={st.session_state.risk}&msg={encoded_msg}"
-            st.code(share_url, language="text")
+        # Get the actual app URL dynamically
+        try:
+            # Streamlit Cloud provides the URL via headers
+            app_url = st.context.headers.get("host", "localhost:8501")
+            protocol = "https" if "localhost" not in app_url else "http"
+            base_url = f"{protocol}://{app_url}"
+        except:
+            base_url = "http://localhost:8501"
+        
+        share_url = f"{base_url}/?report={report_id}&risk={st.session_state.risk}&msg={encoded_msg}"
+        st.code(share_url, language="text")
         
         st.info("🔗 Copy this link to share the threat analysis with others!")
         
